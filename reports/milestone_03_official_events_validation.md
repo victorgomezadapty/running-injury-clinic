@@ -19,7 +19,7 @@ La ruta `scripts/validate_official_events.m` vuelve a procesar cada JSON con `ga
 En MATLAB con Statistics and Machine Learning Toolbox y Signal Processing Toolbox, ejecutar:
 
 ```matlab
-projectRoot = 'C:\Users\victo\OneDrive\Documents\Phisiotherapy DATA SCIENCE\SPORTS_REHAB\Running_Injury_Clinic';
+projectRoot = pwd;
 addpath(fullfile(projectRoot, 'scripts'));
 validate_official_events(projectRoot);
 ```
